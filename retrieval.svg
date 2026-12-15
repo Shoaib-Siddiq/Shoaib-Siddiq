@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="256" viewBox="0 0 800 256" role="img" aria-labelledby="title desc">
+  <title id="title">Where the evidence survives</title>
+  <desc id="desc">Out of 80 answerable questions, BM25 and BGE found the expected article 74 and 71 times, retrieved the evidence 46 and 52 times, and retained the phrase in 33 and 40 answers.</desc>
+  <rect width="800" height="256" rx="14" fill="#101c2c"/>
+  <g font-family="system-ui, sans-serif" font-size="19" fill="#eff5ff">
+    <text x="28" y="38" font-weight="600">80 answerable questions</text>
+    <circle cx="548" cy="31" r="7" fill="#91b5ff"/>
+    <text x="564" y="38">BM25</text>
+    <circle cx="666" cy="31" r="7" fill="#54dfbd"/>
+    <text x="682" y="38">BGE</text>
+    <path d="M28 56H772" stroke="#354458"/>
+    <path d="M250 70V234 M370 70V234 M490 70V234 M610 70V234 M730 70V234" stroke="#28384b"/>
+    <text x="28" y="98">Right article</text>
+    <text x="28" y="158">Labeled evidence</text>
+    <text x="28" y="218">Phrase in answer</text>
+    <g fill="#91b5ff">
+      <rect x="250" y="74" width="444" height="14" rx="4"/>
+      <rect x="250" y="134" width="276" height="14" rx="4"/>
+      <rect x="250" y="194" width="198" height="14" rx="4"/>
+      <text x="704" y="88">74</text><text x="536" y="148">46</text><text x="458" y="208">33</text>
+    </g>
+    <g fill="#54dfbd">
+      <rect x="250" y="96" width="426" height="14" rx="4"/>
+      <rect x="250" y="156" width="312" height="14" rx="4"/>
+      <rect x="250" y="216" width="240" height="14" rx="4"/>
+      <text x="686" y="110">71</text><text x="572" y="170">52</text><text x="500" y="230">40</text>
+    </g>
+  </g>
+</svg>
