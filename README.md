@@ -1,10 +1,10 @@
 # Hi, I’m Shoaib Siddiq
 
-I build machine learning tools in Python. My favorite part is testing where they fail, from search results that miss the answer to classifiers that look better when the same message turns up twice.
+I build machine learning tools in Python and test where they fail. What happens when a search engine finds the right article but misses the answer? How much do duplicate messages inflate a spam filter’s score?
 
 ### [Can a study assistant find the answer?](https://github.com/Shoaib-Siddiq/rag-study-assistant)
 
-I compared keyword search with embeddings on 100 questions. BM25 found the right article more often, but BGE found the passage containing the evidence more often. Even then, the answer sometimes cut the evidence short.
+I compared keyword search with embeddings on 100 questions. On the 80 with answers in the notes, BM25 found the right article more often. BGE found the evidence for six more questions. Both methods returned excerpts even for the 20 questions the notes couldn’t answer.
 
 [![Results for 80 answerable questions. BM25 and BGE found the right article 74 and 71 times, retrieved the labeled phrase 46 and 52 times, and kept it in the answer 33 and 40 times.](retrieval.svg)](https://github.com/Shoaib-Siddiq/rag-study-assistant/blob/main/PASSAGE_STUDY.md)
 
